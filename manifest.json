@@ -1,0 +1,18 @@
+{
+  "customizes": "https://github.com/Trigve-Hagen/easy-life-test-email",
+  "assets": [
+    {"key": "brand_name", "type": "title", "value": "Hale & Koss"},
+    {"key": "hero_image", "type": "image", "url": "https://images.unsplash.com/photo-1758518731462-d091b0b4ed0d?w=600&h=300&fit=crop&q=80", "alt_text": "Two business professionals signing a contract at a table"},
+    {"key": "hero_headline", "type": "title", "value": "Clear Legal Advice, No Jargon"},
+    {"key": "hero_body", "type": "body", "value": "A small family law and estate planning practice that explains your options plainly before you decide anything."},
+    {"key": "cta_text", "type": "title", "value": "Book a consultation"},
+    {"key": "feature_1_title", "type": "title", "value": "Flat fees"},
+    {"key": "feature_1_body", "type": "body", "value": "Every case gets a flat fee, agreed in writing, before work starts."},
+    {"key": "feature_2_title", "type": "title", "value": "Real conversations"},
+    {"key": "feature_2_body", "type": "body", "value": "The first meeting is honest advice, never a sales pitch."},
+    {"key": "feature_3_title", "type": "title", "value": "Family focused"},
+    {"key": "feature_3_body", "type": "body", "value": "Family law, wills, and estate planning, nothing else."},
+    {"key": "footer_text", "type": "body", "value": "You're receiving this because you asked to hear from Hale & Koss."},
+    {"key": "footer_address", "type": "body", "value": "45 Courthouse Square, Marlow, OH 44201"}
+  ]
+}
